@@ -16,15 +16,24 @@ Subsi is the app this file points to first: a subscription tracker and daily-bud
 - [Subsi on the App Store](https://apps.apple.com/app/id6831991844)
 - [Subsi on Google Play](https://play.google.com/store/apps/details?id=com.ay.subsi)
 
+## Jackall
+
+- [Jackall: multi tool app](https://yelkovan.ai/en/jackall/): an offline multi tool app with 60 tools and 8 games; one-time purchase, no subscription, no ads, no account
+- [Çok aletli uygulama: Jackall](https://yelkovan.ai/jackall/): Turkish version of the page above
+- [Jackall support](https://yelkovan.ai/en/jackall/support/): how-to answers and contact
+- [Jackall privacy addendum](https://yelkovan.ai/en/jackall/privacy/): what data the app handles (nothing about you leaves the phone)
+- [Jackall on the App Store](https://apps.apple.com/app/id6838626293)
+- [Jackall on Google Play](https://play.google.com/store/apps/details?id=com.ay.caki)
+
 ## Other apps
 
 - [Sorula](https://sorula.app): exam preparation for students in Turkey (Turkish)
 - [Faby](https://www.fabyfun.com): personal bedtime stories with your child as the hero
 - [Wonderwhy](https://wonderwhy.net): a personal audio news briefing on the topics you pick
 - [Map & More](https://yelkovan.ai/en/mapandmore/): day-by-day trip plans, maps and packing lists
-- [Astronova](https://yelkovan.ai/en/astronova/): an endless space game played with one tap
+- [Astronova](https://yelkovan.ai/en/astronova/): an endless space climbing game played with one tap; one-time purchase on iOS, free on Android
 - [Telveli](https://yelkovan.ai/en/telveli/): tarot, playing-card and Turkish coffee readings (Android)
-- [Karnet](https://yelkovan.ai/en/karnet/): a city-walking game with a stamp passport, in Istanbul, Izmir and Ankara
+- [Karnet](https://yelkovan.ai/en/karnet/): a city-walking game with a stamp passport, in eight cities (Istanbul, Ankara, Izmir, Antalya, London, Rome, Barcelona, New York)
 
 ## Company and legal
 
