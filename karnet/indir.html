@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Karnet · İndir</title>
+<style>:root{color-scheme:light dark}body{font:17px/1.5 system-ui,sans-serif;margin:0;display:grid;place-items:center;min-height:100vh;text-align:center;padding:24px;box-sizing:border-box}h1{font-size:24px;margin:0 0 8px}a{display:block;margin:10px auto;padding:12px 18px;border:1px solid #888;border-radius:10px;color:inherit;text-decoration:none;max-width:260px}</style>
+</head>
+<body>
+<main>
+<h1>Karnet</h1>
+<p id="m">Uygulamayı indir:</p>
+<a id="i" href="https://apps.apple.com/app/apple-store/id6834421112?pt=127572400&amp;ct=karnet-tr-web&amp;mt=8">App Store</a>
+</main>
+<script>
+// <site>/indir?k=<kanal>&d=<dil>. Yelkovan/sosyal-icerik/baglantilar/uret.py üretir, elle düzenleme.
+(function(){
+var L={"tr":{"tiktok":["https://apps.apple.com/app/apple-store/id6834421112?pt=127572400&ct=karnet-tr-tiktok&mt=8",null],"instagram":["https://apps.apple.com/app/apple-store/id6834421112?pt=127572400&ct=karnet-tr-instagram&mt=8",null],"youtube":["https://apps.apple.com/app/apple-store/id6834421112?pt=127572400&ct=karnet-tr-youtube&mt=8",null],"facebook":["https://apps.apple.com/app/apple-store/id6834421112?pt=127572400&ct=karnet-tr-facebook&mt=8",null],"linkedin":["https://apps.apple.com/app/apple-store/id6834421112?pt=127572400&ct=karnet-tr-linkedin&mt=8",null],"web":["https://apps.apple.com/app/apple-store/id6834421112?pt=127572400&ct=karnet-tr-web&mt=8",null]}};
+var T={"tr":{"indir":"Uygulamayı indir:","gidiyor":"Mağazaya yönlendiriliyorsun…","yalnizIos":"Uygulama şu an yalnız App Store'da."}};
+var q=new URLSearchParams(location.search);
+var k=(q.get('k')||'').toLowerCase(); if(["tiktok","instagram","youtube","facebook","linkedin"].indexOf(k)<0) k='web';
+var d=(q.get('d')||'').toLowerCase();
+if(!L[d]) d=(navigator.language||'').toLowerCase().indexOf('en')===0&&L.en?'en':'tr';
+var ios=L[d][k][0], play=L[d][k][1], t=T[d];
+var ua=navigator.userAgent;
+var isIOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&'ontouchend' in document);
+var isAnd=/Android/.test(ua);
+var m=document.getElementById('m');
+document.documentElement.lang=d;
+document.getElementById('i').href=ios;
+if(play) document.getElementById('g').href=play;
+var hedef=isIOS?ios:(isAnd?play:null);
+m.textContent=hedef?t.gidiyor:(isAnd?t.yalnizIos:t.indir);
+if(hedef) location.replace(hedef);
+})();
+</script>
+</body>
+</html>
