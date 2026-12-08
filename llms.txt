@@ -12,6 +12,7 @@ Subsi is the app this file points to first: a subscription tracker and daily-bud
 - [iPhone'da aboneliklerini nasıl görürsün](https://yelkovan.ai/subsi/iphone-abonelikleri-gor/): where to see subscriptions on an iPhone, what the list misses, where to cancel (Turkish)
 - [Maaştan günlük limit nasıl hesaplanır](https://yelkovan.ai/subsi/maastan-gunluk-limit/): daily spending limit until payday, formula and worked example (Turkish)
 - [Abonelik zamları](https://yelkovan.ai/subsi/abonelik-zamlari/): current monthly prices and latest price increases of common subscriptions in Turkey (Netflix, Spotify, YouTube Premium, Disney+, Amazon Prime, Apple, Google One…), with dates and sources (Turkish, updated monthly)
+- [Banka bağlantısız abonelik takibi](https://yelkovan.ai/subsi/banka-baglantisiz-abonelik-takibi/): subscription tracker apps on the Turkish App Store compared by price model, bank linking, account, ads and App Store privacy label, with sources (Turkish)
 - [Subsi support](https://yelkovan.ai/en/subsi/support/): how-to answers and contact
 - [Subsi privacy addendum](https://yelkovan.ai/en/subsi/privacy/): what data the app handles (none leaves the phone)
 - [Subsi on the App Store](https://apps.apple.com/app/id6831991844)
